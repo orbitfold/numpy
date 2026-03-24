@@ -4,7 +4,7 @@ installed_headers = [
   'numpy/arrayobject.h',
   'numpy/arrayscalars.h',
   'numpy/dtype_api.h',
-  'numpy/halffloat.h',
+  'numpy/halfloat.h',
   'numpy/ndarrayobject.h',
   'numpy/ndarraytypes.h',
   'numpy/npy_2_compat.h',
